@@ -1,0 +1,78 @@
+/* style.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+  }
+
+  .page-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* alles horizontaal centreren */
+  }
+  
+  
+  h1 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .controls {
+    display: flex;
+    justify-content: center; /* center horizontaal */
+    gap: 10px; /* ruimte tussen dropdown en button */
+    margin-bottom: 20px;
+  }
+  
+  #categoryFilter, #sortPrice {
+    padding: 8px 12px;
+    margin: 10px 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+  }
+  
+  #sortPrice:hover, #categoryFilter:hover {
+    border-color: #007bff;
+  }
+  
+  #productList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+    max-width: 800px;   /* voorkomt dat grid te breed wordt */
+    width: 100%
+  }
+  
+  .product-card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  
+  .product-card h3 {
+    margin: 10px 0;
+  }
+  
+  .product-card p {
+    margin: 5px 0;
+  }
+  
+  .product-card button {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .product-card button:hover {
+    background-color: #005fcc;
+  }
+  
